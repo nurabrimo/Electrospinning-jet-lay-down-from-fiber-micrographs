@@ -1,0 +1,12 @@
+# Versions used for the paper (Python 3.13). The stored estimators (results/models/*.pt) are pickled sbi/PyTorch
+# objects, so sbi and torch should match these versions to load them.
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
+opencv-python-headless==5.1.0.95
+scikit-image==0.26.0
+tifffile==2026.11.26
+pillow==13.0.0
+torch==2.15.0
+sbi==0.28.0

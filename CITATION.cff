@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the article below."
+title: "Micrographs, simulations, trained estimators and code for simulation-based inference of electrospinning lay-down"
+version: 1.0.0
+repository-code: "https://github.com/nurabrimo/Electrospinning-jet-lay-down-from-fiber-micrographs"
+license: MIT
+date-released: 2026-12-18
+authors:
+  - family-names: Brimo
+    given-names: Nura
+  - family-names: Öner
+    given-names: Kübra Kırali
+  - family-names: Harb
+    given-names: Hassan
+  - family-names: Serdaroğlu
+    given-names: Dilek Çökeliler
+preferred-citation:
+  type: article
+  title: "Simulation-based inference of electrospinning jet lay-down from fiber micrographs"
+  authors:
+    - family-names: Brimo
+      given-names: Nura
+    - family-names: Öner
+      given-names: Kübra Kırali
+    - family-names: Harb
+    given-names: Hassan
+  - family-names: Serdaroğlu
+      given-names: Dilek Çökeliler
+  journal: "Digital Discovery"
+  year: 2026
+  notes: "Submitted"
