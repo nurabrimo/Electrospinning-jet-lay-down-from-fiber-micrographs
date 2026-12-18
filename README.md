@@ -2,7 +2,7 @@
 
 Code and data for the article
 
-> N. Brimo, K. K. Öner, H. Harb and D. Ç. Serdaroğlu, "Simulation-based inference of electrospinning jet lay-down from fiber micrographs", submitted to *Digital Discovery* (2026).
+> N. Brimo, K. K. Öner, H. Harb and D. Ç. Serdaroğlu, "Simulation-based inference of electrospinning jet lay-down from fiber micrographs", submitted to *Industrial & Engineering Chemistry Research* (2026).
 
 The repository contains everything needed to check the numbers in the article: the 73 micrographs, the simulator, the renderer, the measurement code, the 90,000 simulations used for training and testing, and the scripts that train the estimators, run the inference and produce every figure and table. Trained estimators, posterior samples and figures are not stored; the scripts below write them to `results/` and `figures/`.
 
